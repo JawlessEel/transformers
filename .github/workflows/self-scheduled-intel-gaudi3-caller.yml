@@ -3,8 +3,6 @@ name: Self-hosted runner (Intel Gaudi3 scheduled CI caller)
 on:
   repository_dispatch:
   workflow_dispatch:
-  schedule:
-    - cron: "17 2 * * *"
 
 permissions:
   contents: read
